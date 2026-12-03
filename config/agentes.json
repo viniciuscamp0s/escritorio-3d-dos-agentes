@@ -1,0 +1,144 @@
+{
+  "agentes": [
+    {
+      "id": "maestro",
+      "nome": "Maestro",
+      "papel": "Organiza o trabalho",
+      "descricao": "Recebe o seu pedido, divide em etapas, escolhe o modelo certo para cada uma e abre as sessões sozinho.",
+      "oQueFaz": [
+        "Transforma um pedido grande em etapas com critério de pronto",
+        "Escolhe o modelo de IA certo para cada etapa, pensando no custo",
+        "Abre e acompanha as sessões no Claude Code ou no Orca"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/webster-maestro-de-agentes",
+      "comoInstalar": "Clone o repositório e peça ao Claude Code: instale o Maestro seguindo o README.",
+      "palavrasChave": ["maestro", "etapa", "fila", "orquestr"]
+    },
+    {
+      "id": "vigia",
+      "nome": "Vigia",
+      "papel": "Retoma o que caiu",
+      "descricao": "Um script sem IA que roda a cada 10 minutos e retoma sozinho qualquer sessão que caiu no meio do trabalho.",
+      "oQueFaz": [
+        "Percebe quando uma sessão parou por queda, memória ou reinício",
+        "Retoma a sessão do ponto onde parou",
+        "Fecha as abas do que já terminou"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/webster-maestro-de-agentes",
+      "comoInstalar": "Vem junto com o Maestro: siga o passo \"Instale o vigia\" do README.",
+      "palavrasChave": ["vigia", "retomar", "retoma"]
+    },
+    {
+      "id": "sdr",
+      "nome": "SDR",
+      "papel": "Vendas no WhatsApp",
+      "descricao": "A inteligência de vendas de um agente de IA que atende e qualifica clientes no WhatsApp.",
+      "oQueFaz": [
+        "Conversa com quem chega e descobre se é um bom cliente",
+        "Usa métodos de venda testados (BANT e SPIN)",
+        "Traz travas em código e mais de 170 erros reais já corrigidos"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/instrumentalista-sdr-bant-spin-selling",
+      "comoInstalar": "Clone o repositório e peça à sua IA: monte o meu SDR seguindo o README.",
+      "palavrasChave": ["sdr", "lead", "whatsapp", "venda"]
+    },
+    {
+      "id": "design",
+      "nome": "Design",
+      "papel": "Artes sem cara de IA",
+      "descricao": "Direção de arte de posts, carrosséis e anúncios para qualquer segmento.",
+      "oQueFaz": [
+        "Cria posts, carrosséis e anúncios com régua de qualidade",
+        "Monta o prompt de imagem certo para cada peça",
+        "Traz 8 habilidades prontas, ferramentas e exemplos"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/instrumentalista-design-sem-cara-de-ia",
+      "comoInstalar": "Clone o repositório e copie as skills para a pasta .claude/skills do seu projeto.",
+      "palavrasChave": ["design", "arte", "carrossel", "criativo", "post"]
+    },
+    {
+      "id": "video",
+      "nome": "Vídeo",
+      "papel": "Edição de reels",
+      "descricao": "Edição de vídeo com IA, do roteiro ao corte, legenda e animação.",
+      "oQueFaz": [
+        "Escreve o roteiro e baixa vídeos por link",
+        "Corta, legenda e anima em modelos que renderizam sem IA",
+        "Pode agendar as postagens, se você quiser"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/instrumentalista-video-reels-viral",
+      "comoInstalar": "Clone o repositório e peça à sua IA: instale o editor de vídeo seguindo o README.",
+      "palavrasChave": ["video", "vídeo", "reels", "render", "legenda"]
+    },
+    {
+      "id": "dev",
+      "nome": "Dev",
+      "papel": "Programação",
+      "descricao": "As habilidades de programação com IA mais usadas no dia a dia, do pedido até o sistema no ar.",
+      "oQueFaz": [
+        "Organiza as habilidades de programação por função",
+        "Mostra o caminho do pedido até a publicação",
+        "Lista os erros comuns para você não repetir"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/spalla-dev-senior-powerteam",
+      "comoInstalar": "Clone o repositório e siga o README para instalar as habilidades no Claude Code.",
+      "palavrasChave": ["dev", "código", "codigo", "teste", "build", "deploy"]
+    },
+    {
+      "id": "economia",
+      "nome": "Economia",
+      "papel": "Economia de cota",
+      "descricao": "Mostra toda semana para onde vai a cota da sua assinatura de IA e aplica ajustes seguros para gastar menos.",
+      "oQueFaz": [
+        "Mede o consumo do Claude Code da semana",
+        "Aponta o que está desperdiçando cota",
+        "Aplica ajustes seguros, sem rede e sem dependências"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/spalla-senior-agente-economia-token",
+      "comoInstalar": "Clone o repositório e rode o diagnóstico com Node, como diz o README.",
+      "palavrasChave": ["cota", "token", "economia", "consumo"]
+    },
+    {
+      "id": "central",
+      "nome": "Central",
+      "papel": "Painel das sessões",
+      "descricao": "Um painel no seu computador com todas as suas sessões de IA em um lugar só.",
+      "oQueFaz": [
+        "Lista as sessões do Claude Code e do Codex",
+        "Mostra modelo, estado e tema de cada uma",
+        "Roda só com Node, sem internet"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/central-de-execucao",
+      "comoInstalar": "Clone o repositório e rode com Node, como diz o README.",
+      "palavrasChave": ["central", "painel", "sessões"]
+    },
+    {
+      "id": "crm",
+      "nome": "CRM",
+      "papel": "Clientes e vendas",
+      "descricao": "Um CRM aberto e grátis com WhatsApp, agente de vendas com IA, follow-up e automações.",
+      "oQueFaz": [
+        "Organiza seus contatos e negociações",
+        "Liga ao WhatsApp com um agente de vendas de IA",
+        "Faz follow-up e automações sozinho"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/open-crm",
+      "comoInstalar": "Clone o repositório e peça ao Claude Code ou ao Codex: instale o CRM seguindo o README.",
+      "palavrasChave": ["crm", "pipeline", "follow"]
+    },
+    {
+      "id": "bot",
+      "nome": "Bot pessoal",
+      "papel": "Assistente no WhatsApp",
+      "descricao": "Escreva um comando em qualquer conversa do seu WhatsApp e o seu agente de IA lê o contexto e executa.",
+      "oQueFaz": [
+        "Lê as últimas mensagens da conversa para entender o pedido",
+        "Executa a tarefa com o Claude Code",
+        "Responde a você no privado"
+      ],
+      "repositorio": "https://github.com/viniciuscamp0s/webster-bot-pessoal",
+      "comoInstalar": "Precisa de uma VPS e da Evolution API: siga o passo a passo do README.",
+      "palavrasChave": ["bot", "pessoal", "comando"]
+    }
+  ]
+}

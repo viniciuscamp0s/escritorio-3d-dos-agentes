@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+# Portões antes de qualquer push. Ligue com: npm run hooks:instalar
+set -e
+# Privacidade primeiro: nada sai com dado pessoal ou interno (ferramentas/varredura.mjs, termos em publicar.local.json).
+node "$(git rev-parse --show-toplevel)/ferramentas/varredura.mjs" --pre-push
+VITEST_MAX_WORKERS=${VITEST_MAX_WORKERS:-1} npm test
+npm run build

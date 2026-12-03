@@ -1,0 +1,5 @@
+node_modules
+dist
+publicar.local.json
+public/status.json
+.playwright-mcp

@@ -1,0 +1,9 @@
+{
+  "atualizadoEm": "2026-01-01T12:00:00.000Z",
+  "agentes": {
+    "maestro": { "estado": "trabalhando", "tarefa": "Dividindo o pedido em 3 etapas" },
+    "dev": { "estado": "trabalhando", "tarefa": "Rodando os testes" },
+    "design": { "estado": "esperando", "tarefa": "Esperando você aprovar a arte" },
+    "video": { "estado": "erro", "tarefa": "Render parou: falta espaço em disco" }
+  }
+}

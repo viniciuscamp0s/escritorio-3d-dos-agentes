@@ -1,0 +1,25 @@
+{
+  "name": "escritorio-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Um escritorio 3D onde cada agente de IA tem a sua sala.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "status": "node ferramentas/status-do-claude-code.mjs",
+    "varredura": "node ferramentas/varredura.mjs",
+    "hooks:instalar": "git config core.hooksPath .githooks"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.180.0",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}
