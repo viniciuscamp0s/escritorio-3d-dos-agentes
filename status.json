@@ -1,0 +1,37 @@
+{
+  "atualizadoEm": "2026-12-03T15:10:56.663Z",
+  "agentes": {
+    "maestro": {
+      "estado": "trabalhando",
+      "tarefa": "16 sessões · mexeu há menos de 1 min"
+    },
+    "vigia": {
+      "estado": "livre"
+    },
+    "sdr": {
+      "estado": "trabalhando",
+      "tarefa": "2 sessões · mexeu há menos de 1 min"
+    },
+    "design": {
+      "estado": "livre"
+    },
+    "video": {
+      "estado": "livre"
+    },
+    "dev": {
+      "estado": "livre"
+    },
+    "economia": {
+      "estado": "livre"
+    },
+    "central": {
+      "estado": "livre"
+    },
+    "crm": {
+      "estado": "livre"
+    },
+    "bot": {
+      "estado": "livre"
+    }
+  }
+}
