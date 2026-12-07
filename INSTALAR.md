@@ -3,7 +3,7 @@
 Abra o Claude Code (ou o Codex) **na pasta do projeto onde estão os seus agentes** e cole o prompt abaixo.
 
 ```text
-Quero instalar o Escritório 3D de agentes (https://github.com/viniciuscamp0s/escritorio-3d) e ligar aos meus agentes.
+Quero instalar o Escritório 3D de agentes (https://github.com/viniciuscamp0s/escritorio-3d-dos-agentes) e ligar aos meus agentes.
 
 1. Clone o repositório numa pasta nova chamada escritorio-3d, ao lado deste projeto, e rode npm install lá dentro.
 2. Leia os meus agentes e habilidades neste projeto: .claude/agents/*.md, .claude/skills/*/SKILL.md e AGENTS.md (o que
